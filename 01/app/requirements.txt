@@ -1,0 +1,6 @@
+elasticsearch==9.4.1
+tqdm
+transformers
+psycopg2
+psycopg2-binary
+streamlit

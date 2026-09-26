@@ -1,0 +1,18 @@
+[
+    {
+        "unique_id": 2512,
+        "name": "Mbapé",
+        "age": 27,
+        "gender": "male",
+        "symptoms": ["coffing", "snoring"]
+    
+    },
+    {
+        "unique_id": 3321,
+        "name": "Olisé",
+        "age": 22,
+        "gender": "male",
+        "symptoms": ["fever", "coffing"]
+    
+    }
+]
